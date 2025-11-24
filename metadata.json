@@ -1,0 +1,5 @@
+{
+  "name": "FinFlow AI Pipeline",
+  "description": "A Kanban-style workflow manager for financial consulting with Gemini AI document analysis.",
+  "requestFramePermissions": []
+}
